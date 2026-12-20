@@ -16,6 +16,15 @@ async def review(req:Review):
  providers={
  "openai":("OPENAI_API_KEY","https://api.openai.com/v1/chat/completions","gpt-4.1-mini"),
  "openrouter":("OPENROUTER_API_KEY","https://openrouter.ai/api/v1/chat/completions","openai/gpt-4.1-mini"),
+ "deepseek":("DEEPSEEK_API_KEY","https://api.deepseek.com/chat/completions","deepseek-chat"),
+ "mistral":("MISTRAL_API_KEY","https://api.mistral.ai/v1/chat/completions","mistral-small-latest"),
+ "grok":("XAI_API_KEY","https://api.x.ai/v1/chat/completions","grok-3-mini"),
+ "groq":("GROQ_API_KEY","https://api.groq.com/openai/v1/chat/completions","llama-3.3-70b-versatile"),
+ "together":("TOGETHER_API_KEY","https://api.together.xyz/v1/chat/completions","meta-llama/Llama-3.3-70B-Instruct-Turbo"),
+ "fireworks":("FIREWORKS_API_KEY","https://api.fireworks.ai/inference/v1/chat/completions","accounts/fireworks/models/llama-v3p3-70b-instruct"),
+ "perplexity":("PERPLEXITY_API_KEY","https://api.perplexity.ai/chat/completions","sonar"),
+ "cerebras":("CEREBRAS_API_KEY","https://api.cerebras.ai/v1/chat/completions","llama3.3-70b"),
+ "nvidia":("NVIDIA_API_KEY","https://integrate.api.nvidia.com/v1/chat/completions","meta/llama-3.3-70b-instruct"),
  }
  prompt="Review the CV against the job description. Separate evidenced matches, unsupported or missing requirements, ATS readability suggestions and factual rewrite proposals. Never invent qualifications. Do not predict hiring outcomes.\nCV:\n"+req.resume+"\nJOB:\n"+req.job_description
  async with httpx.AsyncClient(timeout=40) as client:

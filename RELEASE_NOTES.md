@@ -7,3 +7,7 @@ Added: optional server-side AI adapters for OpenAI, Anthropic, Gemini and OpenRo
 To run backend locally: `cd backend && pip install -r requirements.txt && AVANORA_ALLOWED_ORIGINS=http://localhost:8000 uvicorn server:app --reload`. Set provider API keys as server environment variables. GitHub Pages cannot run the backend. For public use, deploy backend behind authentication and rate limits.
 
 Supabase OAuth: enable Google and Azure providers in Authentication, register redirect URLs, and configure the Supabase URL/publishable key in `config.js`.
+
+
+## Authentication redesign and expanded AI options
+Avanora now uses an original two-column authentication dialog with the approved logo, typographic form, and CSS-only CV illustration. Added password reset and GitHub/Apple/LinkedIn OAuth adapter buttons, requiring Supabase configuration. Nine additional AI adapter choices were added with fixed server-side endpoints; provider availability is unverified.
