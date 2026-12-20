@@ -48,3 +48,11 @@ The logo concept was generated with Microsoft Copilot. Trademark and licensing c
 ## Author
 
 Naveen Pilla · GitHub: `Naveen62444`
+
+
+## Visual refresh and document import
+Six selectable template cards with distinct CV layouts. PDF text import uses PDF.js; DOCX text import uses Mammoth in the browser (libraries load from CDN, requiring internet). Imported text goes into Summary for manual restructuring; it does not perfectly reconstruct a CV. Legacy DOC, scanned PDF OCR, and authenticated AI/cloud services are not included in this GitHub Pages build. Export a JSON backup before replacing an older version.
+
+
+## Prepare workspace
+Avanora includes an original interview-preparation workspace with a role brief, competency story bank using STAR + Reflection, preparation checklist, practice prompts and TXT/JSON export. This is local-only and does not use AI scoring. See FEATURE_COMPARISON.md for the independent product gap analysis.

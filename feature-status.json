@@ -1,0 +1,126 @@
+[
+  {
+    "feature": "Resume editor",
+    "status": "working"
+  },
+  {
+    "feature": "Six template designs",
+    "status": "working"
+  },
+  {
+    "feature": "PDF text import",
+    "status": "partial"
+  },
+  {
+    "feature": "DOCX text import",
+    "status": "partial"
+  },
+  {
+    "feature": "Legacy DOC and scanned OCR",
+    "status": "planned"
+  },
+  {
+    "feature": "Profile picture",
+    "status": "working"
+  },
+  {
+    "feature": "PDF print export",
+    "status": "partial"
+  },
+  {
+    "feature": "DOCX and JPG exports",
+    "status": "partial"
+  },
+  {
+    "feature": "TXT and JSON exports",
+    "status": "working"
+  },
+  {
+    "feature": "Cover letter",
+    "status": "partial"
+  },
+  {
+    "feature": "Application tracker and CSV",
+    "status": "working"
+  },
+  {
+    "feature": "Visa sponsorship field",
+    "status": "working"
+  },
+  {
+    "feature": "Formatted Excel export",
+    "status": "planned"
+  },
+  {
+    "feature": "ATS parser validation",
+    "status": "partial"
+  },
+  {
+    "feature": "Job description keyword comparison",
+    "status": "partial"
+  },
+  {
+    "feature": "AI CV review",
+    "status": "setup"
+  },
+  {
+    "feature": "Account sign-in",
+    "status": "setup"
+  },
+  {
+    "feature": "Cloud sync",
+    "status": "partial"
+  },
+  {
+    "feature": "OAuth providers",
+    "status": "setup"
+  },
+  {
+    "feature": "Multilingual translations",
+    "status": "partial"
+  },
+  {
+    "feature": "Language animation",
+    "status": "working"
+  },
+  {
+    "feature": "Intro video",
+    "status": "planned"
+  },
+  {
+    "feature": "Mobile and accessibility audit",
+    "status": "partial"
+  },
+  {
+    "feature": "Interview Prepare workspace (STAR stories, checklist, export)",
+    "status": "working"
+  },
+  {
+    "feature": "Mock interview AI scoring",
+    "status": "planned"
+  },
+  {
+    "feature": "Calendar interview scheduling",
+    "status": "planned"
+  },
+  {
+    "feature": "Document version history and undo",
+    "status": "planned"
+  },
+  {
+    "feature": "Public resume links and sharing",
+    "status": "planned"
+  },
+  {
+    "feature": "Passkeys and MFA",
+    "status": "planned"
+  },
+  {
+    "feature": "Application Kanban, insights and calendar",
+    "status": "planned"
+  },
+  {
+    "feature": "Accessible A4/Letter template filtering",
+    "status": "planned"
+  }
+]
