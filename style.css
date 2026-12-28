@@ -148,3 +148,5 @@ html[data-theme=dark] .rt-area [style*="#1d242c"],html[data-theme=dark] .rt-area
 .face{width:28px;height:28px;flex:none;border-radius:50%;object-fit:cover;display:grid;place-items:center;background:#fff;color:#0f6f7c;font-weight:700}
 #signedIn{text-align:center}#signedIn .face{width:72px;height:72px;margin:0 auto 6px;font-size:30px;border:2px solid var(--accent)}
 .auth-body.signed-in>:not(#signedIn,.auth-status,.auth-settings){display:none}
+
+.site-footer{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px;margin-top:40px;padding:8px 4px;background:none;border:0;color:#fff;font-size:14px}.site-footer>span{text-shadow:0 1px 3px #000,0 0 10px #000a}.site-footer nav{display:flex;gap:12px}.site-footer a{display:grid;place-items:center;width:42px;height:42px;border:1px solid #ffffff59;border-radius:50%;background:#121a2b99;color:#fff;transition:background .2s,transform .2s}.site-footer a:hover,.site-footer a:focus-visible{background:#121a2be6;transform:translateY(-2px)}@media print{.site-footer{display:none}}
