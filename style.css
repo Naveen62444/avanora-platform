@@ -142,3 +142,9 @@ table.rv{min-width:520px;background:transparent;font-size:13px}table.rv th,table
 :is(.paper,.rt-area) code{font-family:Consolas,Menlo,monospace;font-size:.92em;background:#8884;border-radius:3px;padding:0 3px}:is(.paper,.rt-area) mark{background:#fff2a8;color:#1d242c;border-radius:2px}
 :is(.paper,.rt-area) hr{border:0;border-top:1px solid #9aa6ad;margin:7px 0}:is(.paper,.rt-area) blockquote{margin:0 0 5px 2em}
 html[data-theme=dark] .rt-area [style*="#1d242c"],html[data-theme=dark] .rt-area [style*="29, 36, 44"]{color:inherit!important}
+
+/* signed-in state */
+#openAccount.me{display:flex;align-items:center;gap:9px;min-width:0;text-align:left}#openAccount.me span:last-child{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.face{width:28px;height:28px;flex:none;border-radius:50%;object-fit:cover;display:grid;place-items:center;background:#fff;color:#0f6f7c;font-weight:700}
+#signedIn{text-align:center}#signedIn .face{width:72px;height:72px;margin:0 auto 6px;font-size:30px;border:2px solid var(--accent)}
+.auth-body.signed-in>:not(#signedIn,.auth-status,.auth-settings){display:none}

@@ -122,7 +122,7 @@ Cloud backup covers **documents and applications only**. Reviewer, LinkedIn and 
 2. Open the SQL Editor and run `schema.sql`.
 3. Put the project URL and **publishable** key in `config.js`. Never put a `service_role` key there.
 4. Under Authentication > URL Configuration, add your site address.
-5. Turn on the providers you want (Google, Azure for Microsoft, GitHub, Apple, LinkedIn OIDC), each with its own client ID and secret.
+5. Turn on the providers you want (Google, Azure for Microsoft, GitHub, LinkedIn OIDC), each with its own client ID and secret.
 
 ## Connecting an AI
 Open **AI assistant** in the app, pick a provider, paste your key and press **Test key**. That's it. Stuck? **Get help** on that page walks you through each provider.
